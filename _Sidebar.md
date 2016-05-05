@@ -1,5 +1,2 @@
-# asd
-* asd
-* **asd \ asd**
-* <http://baidu.com/>
+# **SSS官方wiki**
 * ![My Unicorn](https://github.com/unicorn.png)
